@@ -1,0 +1,16 @@
+<svg width="720" height="180" viewBox="0 0 720 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="180" rx="28" fill="none"/>
+  <g transform="translate(0 0)">
+    <rect x="12" y="12" width="156" height="156" rx="34" fill="#0D0D0D"/>
+    <path d="M90 38L126 58.75V100.25L90 121L54 100.25V58.75L90 38Z" fill="#FF7A1A"/>
+    <path d="M90 38V79.5L54 100.25V58.75L90 38Z" fill="#FFB068"/>
+    <path d="M90 38L126 58.75L90 79.5L54 58.75L90 38Z" fill="white" fill-opacity="0.16"/>
+    <path d="M90 79.5L126 58.75V100.25L90 121V79.5Z" fill="#F25C05"/>
+    <path d="M75.6 92.7L90 100.8L104.4 92.7V109.2L90 117.3L75.6 109.2V92.7Z" fill="#0D0D0D"/>
+  </g>
+  <g fill="#FFFFFF">
+    <text x="196" y="78" font-family="Space Grotesk, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.03em">Institute of</text>
+    <text x="196" y="122" font-family="Space Grotesk, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.04em">Digital Risk</text>
+  </g>
+  <rect x="196" y="136" width="244" height="6" rx="3" fill="#FF7A1A"/>
+</svg>
